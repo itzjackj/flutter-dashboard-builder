@@ -1,0 +1,43 @@
+name: custom_dashboard
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # HTTP for API calls
+  http: ^0.13.6
+
+  # State management
+  flutter_riverpod: ^2.3.2
+
+  # Secure storage for JWT tokens
+  flutter_secure_storage: ^8.0.0
+
+  # UUID generator
+  uuid: ^3.0.0
+
+  # For Export/Import functionality (UPDATED VERSIONS)
+  path_provider: ^2.1.4
+  share_plus: ^10.1.2
+  file_picker: ^8.1.4
+
+  # For storing sort preference
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

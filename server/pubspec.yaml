@@ -1,0 +1,10 @@
+name: dashboard_backend
+description: Dart Frog backend for dashboard app
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dart_frog: ^1.0.0
+  postgres: ^2.6.4
+  uuid: ^4.2.1
